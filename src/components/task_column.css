@@ -1,0 +1,62 @@
+.task-container {
+  background: #9ec3ff;
+  border-radius: 16px;
+  padding: 0;
+  width: 500px;
+  min-width: 280px;
+  max-width: 520px;
+  height: calc(100vh - 120px);
+  max-height: 800px;
+
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* header at the top */
+.task-header {
+  padding: 16px 20px;
+  text-align: center;
+  background-color: rgb(253, 162, 250);
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f2937;
+  border-radius: 12px 12px 0 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.4;
+
+  box-shadow: 0 6px 18px -10px rgba(0, 0, 0, 0.18);
+  flex: 0 0 auto;
+}
+
+/* wrapper around scrollable list */
+.task-content {
+  flex: 1 1 auto;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(103, 255, 242, 0.692);
+
+  min-height: 0; /* crucial for scroll inside flex */
+  box-sizing: border-box;
+}
+
+/* the actual scrollable list of cards */
+.task-card-container {
+  flex: 1 1 auto;
+  min-height: 0; /* enables scroll */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  /* hide scrollbar across browsers */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+.task-card-container::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
